@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|c:\\users\\ahmed rashed\\desktop\\canteensystem\\canteensystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|solutionrelative:canteensystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|c:\\users\\ahmed rashed\\desktop\\canteensystem\\canteensystem\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|solutionrelative:canteensystem\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|c:\\users\\ahmed rashed\\desktop\\canteensystem\\canteensystem\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|solutionrelative:canteensystem\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -29,14 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|c:\\users\\ahmed rashed\\desktop\\canteensystem\\canteensystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|solutionrelative:canteensystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|c:\\users\\ahmed rashed\\desktop\\canteensystem\\canteensystem\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|solutionrelative:canteensystem\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|c:\\users\\ahmed rashed\\desktop\\canteensystem\\canteensystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|solutionrelative:canteensystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E36E076D-2F1C-49A1-8A25-A91A3818D8DE}|CanteenSystem\\CanteenSystem.csproj|c:\\users\\ahmed rashed\\desktop\\canteensystem\\canteensystem\\repos\\implementation\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -106,11 +106,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 285,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Views\\Staff\\Edit.cshtml",
               "RelativeDocumentMoniker": "CanteenSystem\\Views\\Staff\\Edit.cshtml",
@@ -123,7 +123,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Views\\Staff\\Create.cshtml",
               "RelativeDocumentMoniker": "CanteenSystem\\Views\\Staff\\Create.cshtml",
@@ -136,7 +136,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Views\\Staff\\Index.cshtml",
               "RelativeDocumentMoniker": "CanteenSystem\\Views\\Staff\\Index.cshtml",
@@ -162,20 +162,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "StaffController.cs",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Controllers\\StaffController.cs",
               "RelativeDocumentMoniker": "CanteenSystem\\Controllers\\StaffController.cs",
               "ToolTip": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Controllers\\StaffController.cs",
               "RelativeToolTip": "CanteenSystem\\Controllers\\StaffController.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAcwF4AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwFsAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-26T01:32:24.953Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "StaffVM.cs",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Models\\StaffVM.cs",
               "RelativeDocumentMoniker": "CanteenSystem\\Models\\StaffVM.cs",
@@ -214,7 +214,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Views\\User\\Create.cshtml",
               "RelativeDocumentMoniker": "CanteenSystem\\Views\\User\\Create.cshtml",
@@ -227,13 +227,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Views\\User\\Index.cshtml",
               "RelativeDocumentMoniker": "CanteenSystem\\Views\\User\\Index.cshtml",
               "ToolTip": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Views\\User\\Index.cshtml",
               "RelativeToolTip": "CanteenSystem\\Views\\User\\Index.cshtml",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAiwDcAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-25T15:09:55.435Z",
               "EditorCaption": ""
@@ -318,7 +318,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Program.cs",
               "RelativeDocumentMoniker": "CanteenSystem\\Program.cs",
@@ -409,7 +409,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Models\\User.cs",
               "RelativeDocumentMoniker": "CanteenSystem\\Models\\User.cs",

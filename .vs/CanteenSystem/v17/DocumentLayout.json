@@ -118,8 +118,7 @@
               "RelativeToolTip": "CanteenSystem\\Views\\Staff\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-26T02:17:59.849Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-26T02:17:59.849Z"
             },
             {
               "$type": "Document",
@@ -131,8 +130,7 @@
               "RelativeToolTip": "CanteenSystem\\Views\\Staff\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-26T02:03:36.999Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-26T02:03:36.999Z"
             },
             {
               "$type": "Document",
@@ -144,8 +142,7 @@
               "RelativeToolTip": "CanteenSystem\\Views\\Staff\\Index.cshtml",
               "ViewState": "AgIAAAYAAAAAAAAAAAAgwD0AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-26T01:59:59.776Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-26T01:59:59.776Z"
             },
             {
               "$type": "Document",
@@ -157,8 +154,7 @@
               "RelativeToolTip": "CanteenSystem\\Repos\\Interface\\IUserRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-26T01:49:43.247Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-26T01:49:43.247Z"
             },
             {
               "$type": "Document",
@@ -170,8 +166,7 @@
               "RelativeToolTip": "CanteenSystem\\Controllers\\StaffController.cs",
               "ViewState": "AgIAAD0AAAAAAAAAAAAcwFsAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-26T01:32:24.953Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-26T01:32:24.953Z"
             },
             {
               "$type": "Document",
@@ -183,8 +178,7 @@
               "RelativeToolTip": "CanteenSystem\\Models\\StaffVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-26T01:17:23.033Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-26T01:17:23.033Z"
             },
             {
               "$type": "Document",
@@ -196,8 +190,7 @@
               "RelativeToolTip": "CanteenSystem\\Views\\User\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-25T16:03:43.265Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T16:03:43.265Z"
             },
             {
               "$type": "Document",
@@ -209,8 +202,7 @@
               "RelativeToolTip": "CanteenSystem\\Views\\User\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-25T16:03:36.64Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T16:03:36.64Z"
             },
             {
               "$type": "Document",
@@ -222,8 +214,7 @@
               "RelativeToolTip": "CanteenSystem\\Views\\User\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-25T15:35:54.972Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T15:35:54.972Z"
             },
             {
               "$type": "Document",
@@ -233,7 +224,7 @@
               "RelativeDocumentMoniker": "CanteenSystem\\Views\\User\\Index.cshtml",
               "ToolTip": "C:\\Users\\Ahmed Rashed\\Desktop\\CanteenSystem\\CanteenSystem\\Views\\User\\Index.cshtml",
               "RelativeToolTip": "CanteenSystem\\Views\\User\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-25T15:09:55.435Z",
               "EditorCaption": ""
@@ -248,8 +239,7 @@
               "RelativeToolTip": "CanteenSystem\\Controllers\\UserController.cs",
               "ViewState": "AgIAADEAAAAAAAAAAAAowFkAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T15:06:01.889Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T15:06:01.889Z"
             },
             {
               "$type": "Document",
@@ -261,8 +251,7 @@
               "RelativeToolTip": "CanteenSystem\\Repos\\Implementation\\FoodItemRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T15:01:35.116Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T15:01:35.116Z"
             },
             {
               "$type": "Document",
@@ -274,8 +263,7 @@
               "RelativeToolTip": "CanteenSystem\\Repos\\Implementation\\OrderRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:59:28.452Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:59:28.452Z"
             },
             {
               "$type": "Document",
@@ -287,8 +275,7 @@
               "RelativeToolTip": "CanteenSystem\\Repos\\Implementation\\StaffRepo.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAwwCwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:56:55.246Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:56:55.246Z"
             },
             {
               "$type": "Document",
@@ -300,8 +287,7 @@
               "RelativeToolTip": "CanteenSystem\\Repos\\Implementation\\UserRepo.cs",
               "ViewState": "AgIAAB0AAAAAAAAAAAAIwDYAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:53:09.777Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:53:09.777Z"
             },
             {
               "$type": "Document",
@@ -313,8 +299,7 @@
               "RelativeToolTip": "CanteenSystem\\Repos\\Interface\\IRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:51:02.602Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:51:02.602Z"
             },
             {
               "$type": "Document",
@@ -326,8 +311,7 @@
               "RelativeToolTip": "CanteenSystem\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:49:42.812Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:49:42.812Z"
             },
             {
               "$type": "Document",
@@ -339,8 +323,7 @@
               "RelativeToolTip": "CanteenSystem\\Migrations\\20260425144637_2.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:46:38.134Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:46:38.134Z"
             },
             {
               "$type": "Document",
@@ -352,8 +335,7 @@
               "RelativeToolTip": "CanteenSystem\\Migrations\\20260425144532_1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:45:33.006Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:45:33.006Z"
             },
             {
               "$type": "Document",
@@ -365,8 +347,7 @@
               "RelativeToolTip": "CanteenSystem\\Models\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T14:39:28.256Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T14:39:28.256Z"
             },
             {
               "$type": "Document",
@@ -378,8 +359,7 @@
               "RelativeToolTip": "CanteenSystem\\Models\\Order.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T13:59:22.149Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T13:59:22.149Z"
             },
             {
               "$type": "Document",
@@ -391,8 +371,7 @@
               "RelativeToolTip": "CanteenSystem\\Models\\FoodItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T13:56:35.507Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T13:56:35.507Z"
             },
             {
               "$type": "Document",
@@ -404,8 +383,7 @@
               "RelativeToolTip": "CanteenSystem\\Models\\Staff.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T13:52:43.173Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T13:52:43.173Z"
             },
             {
               "$type": "Document",
@@ -417,8 +395,7 @@
               "RelativeToolTip": "CanteenSystem\\Models\\User.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAAwBYAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T10:25:47.59Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-25T10:25:47.59Z"
             }
           ]
         }
