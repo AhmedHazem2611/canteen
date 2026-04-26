@@ -1,0 +1,36 @@
+﻿@model StaffVM
+
+<h2>Create Staff</h2>
+<hr />
+<form method="post">
+	<div>
+		<label>Name</label>
+		<input class="form-control" asp-for=StaffName required/>
+	</div>
+	<div>
+		<label>Jobtitle</label>
+		<input class="form-control" asp-for=JobTitle required/>
+	</div>
+	<div>
+		<label>Phone Number</label>
+		<input class="form-control" asp-for=PhoneNumber required/>
+	</div>
+	<div>
+		<label>Status</label>
+		<input class="form-control" asp-for=Status required/>
+	</div>
+	<div>
+		<label>User</label>
+		<select class="form-select" asp-for="CreatedByUserId">
+			<option value="">---Select Role---</option>
+			@foreach(User user in Model.Users)
+			{
+				<option value="@user.UserId">@user.UserName</option>
+			}
+		</select>
+		
+	</div>
+
+	<button method="submit" class="btn btn-primary">Submit</button>
+	<div asp-validation-summary="All" class="text-danger"></div>
+</form>

@@ -1,0 +1,36 @@
+﻿@model User
+
+<h2>Create User</h2>
+<hr />
+<form method="post">
+	<div>
+		<label>Name</label>
+		<input class="form-control" asp-for=UserName required/>
+	</div>
+	<div>
+		<label>Email</label>
+		<input class="form-control" asp-for=EmailAddress required/>
+	</div>
+	<div>
+		<label>Phone Number</label>
+		<input class="form-control" asp-for=PhoneNumber required/>
+	</div>
+	<div>
+		<label>Password</label>
+		<input type="password" class="form-control" asp-for=Password required/>
+	</div>
+	<div>
+		<label>Role</label>
+		<select class="form-select" asp-for="Role">
+			<option value="">---Select Role---</option>
+			<option value="Customer">Customer</option>
+			<option value="Admin">Admin</option>
+		</select>
+
+
+		
+	</div>
+
+	<button method="submit" class="btn btn-primary">Submit</button>
+	<div asp-validation-summary="All" class="text-danger"></div>
+</form>
